@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0528/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0528/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 供養十二大威德天報恩品
+  identifiers:
+    krp: KR6j0528
+    cbeta: T21n1297
+    cbeta_old_id: T21n1297
+    authorityid: CA0001171
+    json_key: T1297
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1297.xml
+    old_id: T21n1297
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0528_000-T.yaml, hash: 'sha256:ede3bf9d50671b1eed4f264dc4774c2646103ee005c6df2517a3a2dfcd580afc'}
+  - {seq: 1, filename: KR6j0528_001-T.yaml, hash: 'sha256:a858ea5c3ed2c2ae6d1b8cc3c6b9ec0fdc5fa706ca5c43dc79c43e153557af28'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0528_000-T.markers.yaml, hash: 'sha256:9fbb22ea97dcbb675f8609978a11ce626997508d1ea5ba6e8580b567eacdea83'}
+  - {seq: 1, role: markers, filename: assets/KR6j0528_001-T.markers.yaml, hash: 'sha256:e2ad1081fe2d4943e52d51c42c4e1e3368883dff23d6d56b47978d9f6c8da15a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0528_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2410
+  label: 供養十二大威德天報恩品一卷
+  type: juan
+  level: 1
+hash: sha256:7b5f16f9f10ab6f568ac6d8dbede64756de7b810673146440b0931a974f0faa6

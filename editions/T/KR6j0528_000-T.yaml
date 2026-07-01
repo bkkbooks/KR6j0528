@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0528/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 供養十二大威德天報恩品
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1297.xml
+    old_id: T21n1297
+hash: sha256:ede3bf9d50671b1eed4f264dc4774c2646103ee005c6df2517a3a2dfcd580afc

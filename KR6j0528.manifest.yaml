@@ -1,0 +1,45 @@
+canonical_identifier: bkk:krp/KR6j0528/v1
+canonical_location: https://kanripo.org/bkk/KR6j0528/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 供養十二大威德天報恩品
+  identifiers:
+    alt_id:
+    - T21n1297
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1297.xml
+    old_id: T21n1297
+  edition:
+    short: bkk
+editions:
+- short: 原
+  label: 原
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0528_000.yaml, hash: 'sha256:ede3bf9d50671b1eed4f264dc4774c2646103ee005c6df2517a3a2dfcd580afc'}
+  - {seq: 1, filename: KR6j0528_001.yaml, hash: 'sha256:cf9645165adc0a340622a2e0f08e67021d7875dbfdcb8525ddfd169b4f93f60d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0528_001.markers.yaml, hash: 'sha256:c88f93eb39a7a148e94e10f9d05b488edbeb44a9623110f20e2039b7fca1aa29'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0528_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2410
+  label: 供養十二大威德天報恩品一卷
+  type: juan
+  level: 1
+hash: sha256:d6e5eed4e7625bd01f6b021cde6d493f0b2a47d2cf7b2defab5f1eb37f140841
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
