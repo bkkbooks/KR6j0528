@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0528_000.yaml, hash: 'sha256:ede3bf9d50671b1eed4f264dc4774c2646103ee005c6df2517a3a2dfcd580afc'}
-  - {seq: 1, filename: KR6j0528_001.yaml, hash: 'sha256:cf9645165adc0a340622a2e0f08e67021d7875dbfdcb8525ddfd169b4f93f60d'}
+  - {seq: 1, filename: KR6j0528_001.yaml, hash: 'sha256:a858ea5c3ed2c2ae6d1b8cc3c6b9ec0fdc5fa706ca5c43dc79c43e153557af28'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0528_001.markers.yaml, hash: 'sha256:c88f93eb39a7a148e94e10f9d05b488edbeb44a9623110f20e2039b7fca1aa29'}
+  - {seq: 0, role: markers, filename: assets/KR6j0528_000.markers.yaml, hash: 'sha256:0e69ca8fe23413b06f0d6c64313bbf3fda7026a76d663f3b274234f276d096e1'}
+  - {seq: 1, role: markers, filename: assets/KR6j0528_001.markers.yaml, hash: 'sha256:2abcfd43da44ef084612cab70c3e54e2025b3058240c37541f7baff76ad98f79'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 供養十二大威德天報恩品一卷
   type: juan
   level: 1
-hash: sha256:d6e5eed4e7625bd01f6b021cde6d493f0b2a47d2cf7b2defab5f1eb37f140841
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:1db267b814b9baf09058088e70d26e23e9e0dbbae6f077b601f80564beae3e62
